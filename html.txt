@@ -1,0 +1,46 @@
+<html>
+<body>
+<table border=1>
+	<tr>
+		<th> ELECTRICITY BILL </th>
+		<th> CONSUMER UNIT</th>
+	</tr>
+	<tr>
+		<td>cu<100</td>
+		<td>200</td>
+	</tr>
+	<tr>
+		<td>100<=cu<=149</td>
+		<td>200+cu*.50</td>
+	</tr>
+	<tr>
+		<td>150<=cu<=200</td>
+		<td>200</td>
+	</tr>
+	<tr>
+		<td>79-82</td>
+		<td>3</td>
+	</tr>
+	<tr>
+		<td>75-78</td>
+		<td>1</td>
+	</tr>
+</table>
+<form method ="post" action="">
+Name:<input name ="name">
+consumer unit:<input name ="consumer unit">
+	<button type="submit">Send</button>
+</form>
+<?php
+$name=$_POST['name']??" ";
+$cu = (int)($_POST['consumer unit']??"");
+echo"Name:-".$name;
+	if(cu<100)
+		{echo "<br>".$cu."= bill is 200rs";}
+	elseif($cu>100 && $cu<150)
+		{echo "<br>".$cuunit."=Attendance mark 7 Marks ";}
+	else
+		{echo "<br.".$attper."=Attendance mark 0 Marks ";}
+?>
+</body>
+</html>
