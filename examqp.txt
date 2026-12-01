@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Online Examination Form</title>
+
+<style>
+body {
+    background-color: lightgrey;
+    font-family: Arial;
+}
+
+h2 {
+    text-align: center;
+    color: blue;
+}
+
+table {
+    background-color: lightgreen ;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+td {
+    padding: 8px;
+}
+
+input, select, textarea {
+    padding: 6px;
+}
+
+input[type="submit"], input[type="reset"] {
+    background-color: purple;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<h2>ONLINE EXAMINATION FORM</h2>
+
+<form name="exam" onsubmit="return Submit1()">
+
+<table align="center">
+
+<tr>
+<td>STUDENT NAME</td>
+<td><input type="text" name="name"></td>
+</tr>
+
+
+<tr>
+<td>REGISTER NUMBER</td>
+<td><input type="text" name="regno"></td>
+</tr>
+
+
+
+<tr>
+<td>EXAM DATE</td>
+<td><input type="date" id="examdate"></td>
+</tr>
+
+
+<tr>
+<td>QUESTION 1</td>
+<td>
+What does HTML stands for ?
+<br><br>
+<input type="radio" name="q1" value="A"> Hyper Text Markup Langauge
+<br><br>
+<input type="radio" name="q1" value="B"> High Text Machine Langauge
+<br><br>
+<input type="radio" name="q1" value="C"> Simple Markup Langauge
+<br><br>
+</td>
+</tr>
+
+<tr>
+<td>QUESTION 2</td>
+<td>
+How many heading tags are available in HTML?
+<br><br>
+
+<input type="radio" name="q2" value="A"> 6
+<br>
+<input type="radio" name="q2" value="B"> 4
+<br>
+<input type="radio" name="q2" value="C"> 3
+<br><br>
+</td>
+</tr>
+
+<tr>
+<td>QUESTION 3</td>
+<td>
+What is difference between opening and closing tags?
+<br>
+<input type="radio" name="q3" value="A"> Both have slash
+<br>
+<input type="radio" name="q3" value="B"> Closing tags has a slash
+<br>
+<input type="radio" name="q3" value="C"> There is no difference
+<br><br>
+</td>
+</tr>
+
+<tr>
+<td>QUESTION 4 </td>
+<td>
+Which attribute is used to provide a link in an anchor tag?
+<br>
+<input type="radio" name="q4" value="A">&lt;a&gt;
+<br><br>
+<input type="radio" name="q4" value="B">&lt;href&gt
+<br><br>
+<input type="radio" name="q4" value="C"> link
+<br><br>
+</td>
+</tr>
+
+<tr>
+<td>DECLARATION</td>
+<td>
+<input type="checkbox" id="declaration">
+I agree to the examination rules.
+</td>
+</tr>
+
+<tr>
+<td></td>
+<td>
+<input type="submit" value="Submit Exam">
+<input type="reset" value="Clear">
+</td>
+</tr>
+
+</table>
+</form>
+
+<script>
+
+function Submit1()
+{
+	if(document.exam.name.value == "" || document.exam.name.value == null )
+	{
+		alert("Name can't be blank ");
+		return false;
+	}
+	if(document.exam.regno.value == "" || document.exam.regno.value == null )
+	{
+		alert("Enter the register number ");
+		return false;
+	}
+	var m=0;
+	if(document.exam.q1.value == "A")
+		m=m+1;
+	if(document.exam.q2.value == "A")
+		m=m+1;
+	if(document.exam.q3.value == "B")
+		m=m+1;
+	if(document.exam.q4.value == "A")
+		m=m+1;
+							
+	alert("Thankyou for attending the exam . your score is " + m + " out of 4 ");
+	return false;
+	}
+</script>		
+
+</body>
+</html>
